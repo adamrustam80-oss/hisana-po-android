@@ -1,2 +1,2 @@
 # hisana-po-android
-Hisana PO Sistem
+Hisana PO Internal Sistem (Hisana Manado Raya)
